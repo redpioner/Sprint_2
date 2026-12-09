@@ -3,11 +3,12 @@ import model.Food;
 import model.Meat;
 import service.ShoppingCart;
 
+/Создание Main.java
+
 import static model.constants.Colour.Green;
 import static model.constants.Colour.Red;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+
 public class Main {
     public static void main(String[] args) {
     Meat meat = new Meat(5, 100);
